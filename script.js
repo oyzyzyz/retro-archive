@@ -136,41 +136,31 @@ const INITIAL_NOVELS = [
 // イラストデータ
 const ILLUSTRATIONS = [
   {
-    title: "タイトル画面イメージ",
-    tag: "8bit / 背景",
+    title: "image01",
+    tag: "",
     imageUrl: "",
-    note: "夜の端末室と緑色のモニター。imageUrl に画像パスやURLを入れると表示されます。"
+    note: "imageUrl に画像パスやURLを入れると表示されます。"
   },
   {
-    title: "主人公立ち絵ラフ",
-    tag: "キャラクター",
+    title: "image02",
+    tag: "",
     imageUrl: "",
-    note: "コートと携帯端末を持ったキャラクター設定画。"
+    note: "imageUrl に画像パスやURLを入れると表示されます。"
   },
   {
-    title: "時計塔の断面図",
-    tag: "世界観 / 設定画",
+    title: "image03",
+    tag: "",
     imageUrl: "",
-    note: "動力室から展望室までの構造メモ。"
+    note: "imageUrl に画像パスやURLを入れると表示されます。。"
   }
 ];
 
 // キャラクター設定
 const CHARACTERS = [
   {
-    name: "アオイ",
-    role: "主人公 / 記録者",
-    profile: "古い端末と記録の修復を担当する青年。無口だが忘れっぽい一面がある。"
-  },
-  {
-    name: "ミコト",
-    role: "案内役 / 演算AI",
-    profile: "レトロなウィンドウ越しに助言をくれる対話システム。感情表現が少し独特。"
-  },
-  {
-    name: "レン",
-    role: "旅人 / 運び屋",
-    profile: "シリーズ各地を巡り、手紙やデータを届ける連絡員。"
+    name: "to be continue...",
+    role: "",
+    profile: ""
   }
 ];
 
@@ -186,7 +176,7 @@ const SERIES_DATA = [
 // 世界観設定
 const WORLD_DATA = [
   {
-    term: "",
+    term: "to be continue...",
     category: "",
     desc: ""
   }
